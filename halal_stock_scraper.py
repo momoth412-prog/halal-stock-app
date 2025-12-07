@@ -38,3 +38,6 @@ df = pd.DataFrame(data_list)
 df.to_csv("halal_stock_list.csv", index=False)
 
 print("Halal stock CSV generated: halal_stock_list.csv")
+streamlit
+yfinance
+pandas
